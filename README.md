@@ -1,11 +1,16 @@
-# .NET component status
+# Monitor de Bateria Pro
 
-MonitorCore is the C# calculation layer planned for the Android application.
-It deliberately contains no Android permissions, hardware access, or fabricated
-sensor values. It consumes kernel-counter samples supplied by the native/Kotlin
-layer.
+Aplicativo Android em Kotlin para acompanhar a bateria do dispositivo.
 
-Important: this project is a .NET Standard library scaffold. It is not yet
-linked into the Android APK. APK integration requires a verified .NET for
-Android binding/runtime packaging path and an end-to-end device build. Do not
-describe C#/.NET as integrated until that build and runtime test pass.
+## Recursos
+- Percentual e estado da bateria em tempo real.
+- Temperatura, tensão e corrente quando o Android disponibilizar.
+- Estimativas de saúde e capacidade, claramente identificadas como estimativas.
+- Histórico local de eventos de carga e descarga durante a execução do app.
+- Gráficos simples e alertas configuráveis.
+
+## Build
+O GitHub Actions compila o APK de depuração e publica o artefato `Monitor-Bateria-Pro-debug`.
+
+## Observações
+A disponibilidade de corrente, capacidade e saúde depende do fabricante, hardware e versão do Android. Este aplicativo não substitui medições de laboratório e não promete precisão quando o sistema não fornece os dados.
