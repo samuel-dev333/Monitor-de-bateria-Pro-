@@ -1,5 +1,0 @@
-# pack-refs with: peeled fully-peeled sorted 
-30045b2ac571225deb3dabb754681fce320c4b4b refs/remotes/origin/feature/1.2.5-native-dotnet-monitor
-bee4d24e39dcacc0083544db9324fa8a467cf2e2 refs/remotes/origin/feature/1.3.0-native-dotnet-monitor
-1449a4d359f7ad3a8b46e516f780ba4b9ed5aebc refs/remotes/origin/feature/floating-performance-monitor
-1f752392b44b6ba56b90f12ef43be932e7ba6403 refs/remotes/origin/main
